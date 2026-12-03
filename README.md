@@ -25,11 +25,7 @@ All files, logs, timestamps, and scanner outcomes are fictional. The website **d
 
 `style.css` provides the shared visual design.
 
-## Two hints
 
-**Hint 1:** Not every function in the program changes a file. Follow the order in which functions execute, especially what happens immediately before the file modification.
-
-**Hint 2:** Examine the preparation routine for an instruction that pauses execution. Try removing only the pause without deleting the operation that modifies the file.
 
 
 ## References
