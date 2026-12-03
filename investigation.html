@@ -26,7 +26,6 @@
     .primary-button{cursor:pointer;font-family:inherit}
     .outline-button{font:700 11px Consolas,monospace;letter-spacing:.5px;color:#c7dae7;background:#122438;border:1px solid #415c73;padding:15px 17px;cursor:pointer}
     .outline-button:hover{border-color:var(--teal);color:#fff}.outline-button:focus-visible{outline:2px solid white;outline-offset:3px}
-    .hintbox{background:#1c2940;border:1px solid #405777;padding:15px 18px;margin-top:12px;color:#d2e1f7;font-size:14px}
     .output{background:#07121d;border:1px solid #395068;border-radius:8px;overflow:hidden;margin-top:30px}
     .output-title{font:12px Consolas,monospace;background:#15263a;color:#8cd6de;padding:13px 17px;border-bottom:1px solid #395068}
     #scan-output{padding:20px;margin:0;min-height:140px;white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.8 Consolas,monospace;color:#cad9e5}
@@ -75,12 +74,6 @@
           <h2>Evidence</h2>
           <p>The scanner began at <strong>14:32:00</strong> and stopped at <strong>14:32:30</strong>. A separate reporting system later received a file-modification alert at <strong>14:34:07</strong>.</p>
           <p>The report time is when the notification arrived—not necessarily when the file was modified.</p>
-          <div class="separator"></div>
-          <button type="button" id="hint-toggle" class="outline-button" aria-expanded="false" aria-controls="hint-1">HINT 1 ▾</button>
-          <div id="hint-1" class="hintbox" hidden>Follow the function calls in <code>main()</code>. Which function runs immediately before the file is modified?</div>
-          <div style="height:12px"></div>
-          <button type="button" id="hint2-toggle" class="outline-button" aria-expanded="false" aria-controls="hint-2">HINT 2 ▾</button>
-          <div id="hint-2" class="hintbox" hidden>A waiting function inside the update preparation routine pauses execution. You can remove that statement or turn it into a Python comment.</div>
         </div>
       </aside>
     </div>
@@ -185,11 +178,6 @@ if __name__ == "__main__":
         sessionStorage.removeItem('cyber266_stage4_complete');
       showResult('info', 'Script reset. Try your investigation again.', '[READY] Scanner simulation initialized.\n[READY] Edit the Python script and select RUN SCANNER TEST.');
     });
-    for (const [buttonId, hintId] of [['hint-toggle','hint-1'], ['hint2-toggle','hint-2']]) {
-      const button = document.getElementById(buttonId);
-      const hint = document.getElementById(hintId);
-      button.addEventListener('click', () => { hint.hidden = !hint.hidden; button.setAttribute('aria-expanded', String(!hint.hidden)); });
-    }
   </script>
 </body>
 </html>
