@@ -86,10 +86,8 @@
         </div>
         <div class="checkpoint-controls">
           <button class="primary-button" type="submit">SUBMIT ANALYSIS <span aria-hidden="true">→</span></button>
-          <button class="hint-button" id="hint-toggle" type="button" aria-expanded="false" aria-controls="hint-text">NEED A HINT?</button>
         </div>
       </form>
-      <p class="hint" id="hint-text" hidden>Hint: Compare the time the scanner ended with the timestamp of the unexpected file modification.</p>
       <div class="feedback" id="feedback" role="status" aria-live="polite" hidden></div>
       <div class="next-step" id="next-step" hidden><a class="primary-button" href="investigation.html">CONTINUE TO CODE INVESTIGATION <span aria-hidden="true">↗</span></a></div>
     </section>
@@ -100,12 +98,6 @@
     const form = document.getElementById('analysis-form');
     const feedback = document.getElementById('feedback');
     const nextStep = document.getElementById('next-step');
-    const hintButton = document.getElementById('hint-toggle');
-    const hint = document.getElementById('hint-text');
-    hintButton.addEventListener('click', () => {
-      hint.hidden = !hint.hidden;
-      hintButton.setAttribute('aria-expanded', String(!hint.hidden));
-    });
     form.addEventListener('submit', (event) => {
       event.preventDefault();
       const picked = new FormData(form).get('analysis');
