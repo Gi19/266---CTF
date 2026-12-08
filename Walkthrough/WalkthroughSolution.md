@@ -17,7 +17,7 @@ The Sleeping Process demonstrates how execution delays can help suspicious progr
 
 **Expected Result:** The player is redirected to Page 2, the Security Report.
 
-*[Insert Screenshot 1 — Mission Briefing]* <img width="3305" height="1880" alt="image" src="https://github.com/user-attachments/assets/1ddcc936-3c97-4dd3-80ee-97b2352f5e05" />
+<img width="3305" height="1880" alt="image" src="https://github.com/user-attachments/assets/1ddcc936-3c97-4dd3-80ee-97b2352f5e05" />*[Screenshot 1 — Mission Briefing]* 
 
 
 ## Step 2 — Security Report
@@ -34,7 +34,7 @@ After selecting the correct answer, click **SUBMIT ANALYSIS** and then **CONTINU
 
 **Explanation:** The scanner only observed the program during its 30-second monitoring window. The later report suggests that suspicious behavior may have occurred outside that period.
 
-*[Insert Screenshot 2 — Correct Security Report Answer]* <img width="2535" height="1352" alt="image" src="https://github.com/user-attachments/assets/7aa2bdd8-5960-406c-b647-c1690dec1426" />
+<img width="2535" height="1352" alt="image" src="https://github.com/user-attachments/assets/7aa2bdd8-5960-406c-b647-c1690dec1426" />*[Screenshot 2 — Correct Security Report Answer]* 
 
 
 ## Step 3 — Code Investigation
@@ -75,10 +75,10 @@ Click **RUN SCANNER TEST**.
 
 Click **CONTINUE TO TIMELINE VERIFICATION**.
 
-*[Insert Screenshot 3 — Modified Python Code]* <img width="915" height="370" alt="image" src="https://github.com/user-attachments/assets/223bbd23-33ca-412d-9616-4041866bd81b" />
+<img width="915" height="370" alt="image" src="https://github.com/user-attachments/assets/223bbd23-33ca-412d-9616-4041866bd81b" />*[Screenshot 3 — Modified Python Code]* 
 
 
-*[Insert Screenshot 4 — Successful Scanner Detection]* <img width="2252" height="765" alt="image" src="https://github.com/user-attachments/assets/bc013303-ee9b-4448-ac07-a94b89f20029" />
+<img width="2252" height="765" alt="image" src="https://github.com/user-attachments/assets/bc013303-ee9b-4448-ac07-a94b89f20029" />*[Screenshot 4 — Successful Scanner Detection]* 
 
 
 ## Step 4 — Timeline Verification
@@ -95,7 +95,7 @@ Click **SUBMIT INVESTIGATION**.
 
 Click **PROCEED TO FLAG RECOVERY**.
 
-*[Insert Screenshot 5 — Timeline Verification]* <img width="2845" height="1555" alt="image" src="https://github.com/user-attachments/assets/1e8de3df-9fbc-46c9-a7be-aaf275fa3cd4" />
+<img width="2845" height="1555" alt="image" src="https://github.com/user-attachments/assets/1e8de3df-9fbc-46c9-a7be-aaf275fa3cd4" />*[Screenshot 5 — Timeline Verification]* 
 
 
 ## Step 5 — Flag Recovery
@@ -110,7 +110,7 @@ Click **RELEASE FLAG**.
 
 The player can copy the flag using the **COPY FLAG** button.
 
-*[Insert Screenshot 6 — Final Flag Recovered]* <img width="1507" height="1250" alt="image" src="https://github.com/user-attachments/assets/aea9d8e5-5227-41a0-8267-ec7a896b3906" />
+<img width="1507" height="1250" alt="image" src="https://github.com/user-attachments/assets/aea9d8e5-5227-41a0-8267-ec7a896b3906" />*[Screenshot 6 — Final Flag Recovered]*
 
 
 
