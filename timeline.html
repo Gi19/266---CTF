@@ -81,11 +81,6 @@
       const form = document.getElementById('quiz-form');
       const feedback = document.getElementById('feedback');
       const next = document.getElementById('next');
-      const hint = document.getElementById('hint-text');
-      document.getElementById('hint-btn').addEventListener('click', (e) => {
-        hint.hidden = !hint.hidden;
-        e.currentTarget.setAttribute('aria-expanded', String(!hint.hidden));
-      });
       if (sessionStorage.getItem('cyber266_stage4_complete') === 'yes') {
         next.hidden = false;
         feedback.hidden = false;
