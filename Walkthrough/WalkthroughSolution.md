@@ -17,7 +17,8 @@ The Sleeping Process demonstrates how execution delays can help suspicious progr
 
 **Expected Result:** The player is redirected to Page 2, the Security Report.
 
-*[Insert Screenshot 1 — Mission Briefing]* 
+*[Insert Screenshot 1 — Mission Briefing]* <img width="3305" height="1880" alt="image" src="https://github.com/user-attachments/assets/1ddcc936-3c97-4dd3-80ee-97b2352f5e05" />
+
 
 ## Step 2 — Security Report
 
@@ -33,13 +34,10 @@ After selecting the correct answer, click **SUBMIT ANALYSIS** and then **CONTINU
 
 **Explanation:** The scanner only observed the program during its 30-second monitoring window. The later report suggests that suspicious behavior may have occurred outside that period.
 
-*[Insert Screenshot 2 — Correct Security Report Answer]*
+*[Insert Screenshot 2 — Correct Security Report Answer]* <img width="2535" height="1352" alt="image" src="https://github.com/user-attachments/assets/7aa2bdd8-5960-406c-b647-c1690dec1426" />
+
 
 ## Step 3 — Code Investigation
-
-This is the main challenge. The player receives an editable Python script named `system_update.py`.
-
-The objective is to identify and remove the operation responsible for delaying the file modification, without changing the rest of the program.
 
 **1. Locate the suspicious function**
 
@@ -73,27 +71,19 @@ The player should not change any other part of the code. The file-writing operat
 
 Click **RUN SCANNER TEST**.
 
-**Expected Result:** The scanner displays a successful detection message because the simulated file modification now occurs during the monitoring window.
+**Expected Result:** Successful detection message.
 
 Click **CONTINUE TO TIMELINE VERIFICATION**.
 
-*[Insert Screenshot 3 — Modified Python Code]*
+*[Insert Screenshot 3 — Modified Python Code]* <img width="915" height="370" alt="image" src="https://github.com/user-attachments/assets/223bbd23-33ca-412d-9616-4041866bd81b" />
 
-*[Insert Screenshot 4 — Successful Scanner Detection]*
+
+*[Insert Screenshot 4 — Successful Scanner Detection]* <img width="2252" height="765" alt="image" src="https://github.com/user-attachments/assets/bc013303-ee9b-4448-ac07-a94b89f20029" />
+
 
 ## Step 4 — Timeline Verification
 
-The player compares the original execution timeline with the modified program.
-
-| Event | Original Script | Modified Script |
-|---|---|---|
-| Scanner starts | 14:32:00 | 14:32:00 |
-| Program starts | 14:32:02 | 14:32:02 |
-| Scanner stops | 14:32:30 | 14:32:30 |
-| File modification | 14:33:39 | 14:32:02 |
-| Detection | Missed | Detected |
-
-The player must answer:
+The player compares the original execution timeline with the modified program and the player must answer:
 
 **Why was the original activity missed?**
 
@@ -101,11 +91,12 @@ The player must answer:
 
 Click **SUBMIT INVESTIGATION**.
 
-**Expected Result:** The website confirms that the explanation is correct and unlocks the final stage.
+**Expected Result:** The website confirms it is correct and unlocks the final stage.
 
 Click **PROCEED TO FLAG RECOVERY**.
 
-*[Insert Screenshot 5 — Timeline Verification]*
+*[Insert Screenshot 5 — Timeline Verification]* <img width="2845" height="1555" alt="image" src="https://github.com/user-attachments/assets/1e8de3df-9fbc-46c9-a7be-aaf275fa3cd4" />
+
 
 ## Step 5 — Flag Recovery
 
@@ -117,16 +108,9 @@ Click **RELEASE FLAG**.
 
 **Final Flag:**
 
-`CYBER266{DELAY_REMOVED_DETECTION_RESTORED}`
-
 The player can copy the flag using the **COPY FLAG** button.
 
-*[Insert Screenshot 6 — Final Flag Recovered]*
+*[Insert Screenshot 6 — Final Flag Recovered]* <img width="1507" height="1250" alt="image" src="https://github.com/user-attachments/assets/aea9d8e5-5227-41a0-8267-ec7a896b3906" />
 
-## Conclusion
 
-This CTF demonstrates MITRE ATT&CK T1678 — Delay Execution through a simulated cybersecurity investigation. The original program delayed its file modification until after the scanner stopped monitoring, allowing the activity to go undetected during the scan.
 
-By removing the execution delay, the player allowed the scanner to observe the suspicious activity. The challenge demonstrates why short monitoring periods may miss delayed behavior and why continuous monitoring and behavioral analysis are important defensive strategies.
-
-All activity is simulated in the browser. No actual malware or Python code is executed.
